@@ -1,8 +1,12 @@
 # overwatchslackbot
 
-A Slack slash command that picks a random Overwatch team for your group and posts it to the channel with a DJ Khaled quote.
+A Slack bot that decides who plays which hero in Overwatch, so your group doesn't have to argue about it.
 
-**This project is retired.** It was written in 2018 and is no longer maintained. The hero list stops at Ashe.
+[Overwatch](https://overwatch.blizzard.com/) is an online shooter where teams of players each pick a character, called a hero. Every hero has one of three roles: tanks protect the team, damage heroes do most of the attacking, and supports heal. A team without a tank or a support usually struggles.
+
+This bot was made for a group of friends who organized their games in Slack, the team chat app. Someone typed `/overwatchme` in a channel, and the bot replied with a random hero for each player. It made sure the team had a workable mix of roles, and it opened every reply with a DJ Khaled quote, just for fun.
+
+**This project is retired.** It was written in 2018 and is no longer maintained. The hero list stops at Ashe, who was new at the time.
 
 ## Usage
 
