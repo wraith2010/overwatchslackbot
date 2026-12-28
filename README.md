@@ -6,7 +6,9 @@ A Slack bot that decides who plays which hero in Overwatch, so your group doesn'
 
 This bot was made for a group of friends who organized their games in Slack, the team chat app. Someone typed `/overwatchme` in a channel, and the bot replied with a random hero for each player. It made sure the team had a workable mix of roles, and it opened every reply with a DJ Khaled quote, just for fun.
 
-**This project is retired.** It was written in 2018 and is no longer maintained. The hero list stops at Ashe, who was new at the time.
+The bot dates from 2018, before the meta (the community's agreed best way to play) took over. Back then, Overwatch let a team pick any mix of heroes, so keeping the roles balanced was up to the players. In 2019 the game added [Role Queue](https://overwatch.blizzard.com/en-us/news/23060961/introducing-role-queue/), which enforces balanced teams itself: two tanks, two damage heroes and two supports.
+
+**This project is retired.** It is no longer maintained. The hero list stops at Ashe, who was new at the time.
 
 ## Usage
 
